@@ -1,0 +1,71 @@
+# =============================================
+# REQUIREMENTS COMPLETOS
+# Bot Telegram + MongoDB + MisticPay + Railway
+# Pydroid 3 + Servidor (Railway/VPS)
+# =============================================
+
+# --- BOT TELEGRAM ---
+python-telegram-bot[job-queue]
+pytz
+
+# --- HTTP / REQUESTS (MisticPay API REST) ---
+httpx
+httpcore
+h11
+requests
+
+# --- MONGODB (async para asyncio) ---
+motor
+pymongo
+
+# --- JÁ INSTALADOS NO PYDROID (dependências) ---
+anyio
+APScheduler
+certifi
+cffi
+dill
+distro
+docutils
+filetype
+idna
+ninja
+packaging
+pkgconfig
+platformdirs
+Pygments
+pybind11
+pycparser
+scikit-build
+tomlkit
+tzlocal
+
+# --- RAILWAY / SERVIDOR (variáveis de ambiente) ---
+python-dotenv
+
+# =============================================
+# STDLIB (não instalar — já vêm com Python):
+# logging, json, os, re, asyncio, datetime
+# =============================================
+
+# COMO INSTALAR:
+# pip install -r requirements.txt
+#
+# No Railway: adicione este arquivo na raiz do projeto
+# O Railway instala automaticamente ao fazer deploy
+# =============================================
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+mongoengine
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+qrcode[pil]
+Pillow
+celery
+redis
+stripe
+gunicorn
+python-json-logger
