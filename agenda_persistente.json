@@ -1,0 +1,145 @@
+{
+  "proximo_id": 12,
+  "agendamentos": {
+    "1": {
+      "id_sessao": 1,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "55219766565",
+      "hora_real": "16:00",
+      "dia_num": 0,
+      "dia_texto": "segunda"
+    },
+    "2": {
+      "id_sessao": 2,
+      "user_id": 6363256839,
+      "nome_telegram": "Fernanda Balaguer",
+      "tel": "21982840661",
+      "hora_real": "09:00",
+      "dia_num": 0,
+      "dia_texto": "segunda",
+      "pagamento": "Pendente"
+    },
+    "3": {
+      "id_sessao": 3,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "21974748457",
+      "hora_real": "17:00",
+      "dia_num": 5,
+      "dia_texto": "sabado",
+      "pagamento": "Pendente"
+    },
+    "4": {
+      "id_sessao": 4,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "229646474747",
+      "hora_real": "13:00",
+      "dia_num": 3,
+      "dia_texto": "quinta",
+      "pagamento": "Pendente"
+    },
+    "5": {
+      "id_sessao": 5,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "21973674748",
+      "hora_real": "15:00",
+      "dia_num": 6,
+      "dia_texto": "domingo",
+      "pagamento": "Pendente"
+    },
+    "6": {
+      "id_sessao": 6,
+      "user_id": 6363256839,
+      "nome_telegram": "Fernanda Balaguer",
+      "tel": "21982840661",
+      "hora_real": "10:00",
+      "dia_num": 2,
+      "dia_texto": "quarta",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "tag_ex": false
+    },
+    "7": {
+      "id_sessao": 7,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "219747477",
+      "hora_real": "14:00",
+      "dia_num": 3,
+      "dia_texto": "quinta",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "tag_ex": false
+    },
+    "8": {
+      "id_sessao": 8,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "2198848484",
+      "hora_real": "17:00",
+      "dia_num": 5,
+      "dia_texto": "sabado",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "tag_ex": true
+    },
+    "9": {
+      "id_sessao": 9,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "219657568",
+      "hora_real": "14:00",
+      "dia_num": 1,
+      "dia_texto": "terca",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "tag_ex": false
+    },
+    "10": {
+      "id_sessao": 10,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "21967474476",
+      "hora_real": "20:00",
+      "dia_num": 0,
+      "dia_texto": "segunda",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "temporario": false,
+      "pular_semana": false
+    },
+    "11": {
+      "id_sessao": 11,
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "21969880200",
+      "hora_real": "08:00",
+      "dia_num": 0,
+      "dia_texto": "segunda",
+      "modalidade": "online",
+      "pagamento": "Pendente",
+      "temporario": false,
+      "pular_semana": false
+    }
+  },
+  "excecoes": {
+    "1": {
+      "ex_id": 1,
+      "id_original": "3",
+      "user_id": 5361154033,
+      "nome_telegram": "J",
+      "tel": "21974748457",
+      "hora_real": "17:00",
+      "dia_num": 5,
+      "dia_texto": "sabado",
+      "modalidade": "presencial",
+      "pagamento": "Pendente",
+      "data_cancelada": "16/05/2026",
+      "novo_cliente": "8"
+    }
+  },
+  "proximo_ex_id": 2
+}
